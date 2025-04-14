@@ -1,0 +1,261 @@
+/* SpaceXLaunches.css - Tema SpaceX */
+
+/* Variáveis de Cor */
+:root {
+  --primary: #005288;       /* Azul SpaceX */
+  --secondary: #F5F5F5;     /* Branco Espacial */
+  --accent: #008CFF;        /* Azul Vibrante */
+  --dark-gray: #1B1B1B;     /* Cinza Escuro */
+  --light-gray: #C0C0C0;    /* Cinza Claro */
+  --white: #FFFFFF;
+  --error: #FF3333;
+}
+
+/* Reset e Estilos Globais */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+  background-color: var(--secondary);
+  color: var(--dark-gray);
+  line-height: 1.6;
+}
+
+/* Container Principal */
+.filter-section {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+  text-align: center;
+  color: var(--primary);
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+/* Seção de Filtros */
+.filter-section {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  background-color: var(--white);
+  border: 1px solid var(--light-gray);
+}
+
+.search-container {
+  flex: 1;
+  min-width: 300px;
+  position: relative;
+}
+
+.year-filter {
+  min-width: 200px;
+}
+
+/* Campos de Entrada */
+input[type="text"],
+select {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 2px solid var(--light-gray);
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background-color: var(--white);
+}
+
+input[type="text"]:focus,
+select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(0, 140, 255, 0.2);
+}
+
+/* Lista de Sugestões */
+.suggestions-list {
+  position: absolute;
+  width: 100%;
+  background: var(--white);
+  border: 2px solid var(--light-gray);
+  border-radius: 8px;
+  margin-top: 0.5rem;
+  z-index: 1000;
+  list-style: none;
+  padding: 0;
+  max-height: 300px;
+  overflow-y: auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.suggestion-item {
+  padding: 0.8rem 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-bottom: 1px solid var(--secondary);
+}
+
+.suggestion-item:hover {
+  background-color: var(--secondary);
+  color: var(--primary);
+}
+
+/* Lista de Lançamentos */
+.launch-list {
+  display: grid;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+}
+
+.launch-item {
+  background: var(--white);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid var(--light-gray);
+}
+
+.launch-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.launch-item h2 {
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+  font-size: 1.8rem;
+}
+
+.launch-date {
+  color: var(--dark-gray);
+  opacity: 0.8;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.launch-details {
+  color: var(--dark-gray);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+/* Galeria de Imagens */
+.image-gallery {
+  margin: 2rem 0;
+}
+
+.mission-patch {
+  display: block;
+  margin: 0 auto 2rem;
+  max-width: 200px;
+  height: auto;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.photo-section h3 {
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+  border-bottom: 2px solid var(--light-gray);
+  padding-bottom: 0.5rem;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.launch-photo {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 1px solid var(--light-gray);
+}
+
+.launch-photo:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Botões e Links */
+.media-links {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.video-link {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background: var(--accent);
+  color: var(--white);
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 140, 255, 0.3);
+}
+
+.video-link:hover {
+  background: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 140, 255, 0.4);
+}
+
+/* Mensagens de Erro */
+.error-message {
+  color: var(--error);
+  background: rgba(255, 51, 51, 0.1);
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+  text-align: center;
+  border: 1px solid rgba(255, 51, 51, 0.3);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .filter-section {
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .launch-item {
+    padding: 1.5rem;
+  }
+
+  .photo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .launch-photo {
+    height: 180px;
+  }
+  
+  .mission-patch {
+    max-width: 150px;
+  }
+  
+  .video-link {
+    width: 100%;
+    text-align: center;
+  }
+}
