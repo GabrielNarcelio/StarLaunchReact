@@ -7,7 +7,7 @@ Uma aplicação React moderna que exibe informações sobre lançamentos da Spac
 ## ✨ Funcionalidades
 
 - 🔍 Busca em tempo real por nome de lançamentos
-- 📅 Filtro por ano (2021-2024)
+- 📅 Filtro por ano (2021-2024) — a confirmar/atualizar
 - 🖼️ Galeria de imagens dos lançamentos
 - 🎥 Links diretos para transmissões
 - 📱 Interface responsiva
